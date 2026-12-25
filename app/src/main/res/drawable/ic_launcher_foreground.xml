@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Pixel-art dungeon shield + glowing sword emblem centered in 66x66 safe zone (21..87) -->
+    <!-- Drop shadow -->
+    <path
+        android:fillColor="#08090F"
+        android:fillAlpha="0.6"
+        android:pathData="M34,36h44v32h-8v8h-8v8h-12v-8h-8v-8h-8z" />
+    <!-- Outer golden pixel shield border -->
+    <path
+        android:fillColor="#E8A33D"
+        android:pathData="M30,30h48v4h4v28h-4v8h-4v4h-4v4h-4v4h-4v4h-16v-4h-4v-4h-4v-4h-4v-4h-4v-8h-4v-28h4z" />
+    <!-- Inner dark slate shield bevel -->
+    <path
+        android:fillColor="#2D354C"
+        android:pathData="M34,34h40v28h-4v8h-4v4h-4v4h-4v4h-8v-4h-4v-4h-4v-4h-4v-8h-4z" />
+    <!-- Shield inner highlight left -->
+    <path
+        android:fillColor="#3E4966"
+        android:pathData="M34,34h20v44h-4v-4h-4v-4h-4v-8h-4v-28z" />
+    <!-- Pixel Sword Blade (Steel) diagonal -->
+    <path
+        android:fillColor="#9EA9BF"
+        android:pathData="M66,34h8v8h-4v4h-4v4h-4v4h-4v4h-4v4h-4v-4h-4v-4h4v-4h4v-4h4v-4h4v-4h4z" />
+    <path
+        android:fillColor="#E8EEF7"
+        android:pathData="M66,34h4v8h-4v4h-4v4h-4v4h-4v4h-4v-4h4v-4h4v-4h4v-4h4z" />
+    <!-- Sword Crossguard (Gold) -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M38,54h8v4h4v4h4v4h4v8h-4v-4h-4v-4h-4v-4h-4v-4h-4z" />
+    <path
+        android:fillColor="#B86B22"
+        android:pathData="M38,58h4v4h4v4h4v4h4v4h-4v-4h-4v-4h-4v-4h-4v-4h-4z" />
+    <!-- Sword Grip & Pommel -->
+    <path
+        android:fillColor="#6D4C41"
+        android:pathData="M38,66h8v4h-4v4h-4z" />
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M34,70h6v6h-6z" />
+    <!-- Ruby gem in shield corner (Amulet nod) -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M62,60h6v6h-6z" />
+    <path
+        android:fillColor="#FF8A80"
+        android:pathData="M62,60h2v2h-2z" />
+    <!-- Highlight pixel on shield top-left -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M32,32h4v4h-4zM72,32h4v4h-4z" />
+</vector>

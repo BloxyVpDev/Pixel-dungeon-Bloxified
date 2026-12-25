@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Dungeon",
+  "description": "Classic offline turn-based pixel-art roguelike dungeon crawler with 6 hero classes, procedural floors, enchantments, and boss battles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

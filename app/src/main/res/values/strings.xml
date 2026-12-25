@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Pixel Dungeon</string>
+    <string name="cd_hero_portrait">Hero portrait</string>
+    <string name="cd_dungeon_map">Dungeon floor map</string>
+    <string name="cd_wait">Wait one turn</string>
+    <string name="cd_search">Search nearby tiles</string>
+    <string name="cd_inventory">Open backpack</string>
+    <string name="cd_menu">Open game menu</string>
+    <string name="cd_hero_info">Hero stats and talents</string>
+    <string name="cd_log_history">Open game log</string>
+    <string name="cd_sound_toggle">Toggle sound effects</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_close">Close dialog</string>
+</resources>
